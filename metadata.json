@@ -1,0 +1,7 @@
+{
+  "name": "Chris EDU",
+  "description": "An AI-powered academic assistant for students to help with homework, analysis, project generation, and creating educational videos to explain complex topics.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
